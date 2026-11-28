@@ -1,0 +1,13 @@
+# Ne jamais embarquer de secrets ni d'artefacts locaux dans l'image Docker
+.env
+.env.*
+.git
+.gitignore
+.venv
+venv
+__pycache__
+*.py[cod]
+.pytest_cache
+.vscode
+.idea
+*.log
