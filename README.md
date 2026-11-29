@@ -28,7 +28,7 @@ Cette solution repose sur une architecture **hybride, explicable et frugale en t
 ### Option 1 — En local avec Python & Streamlit
 
 ```bash
-git clone https://github.com/<VOTRE_COMPTE>/<NOM_DU_REPO>.git
+git clone https://github.com/monci2004/CDC_hackathon_Pricing_Agent.git
 cd <NOM_DU_REPO>
 
 python -m venv .venv
