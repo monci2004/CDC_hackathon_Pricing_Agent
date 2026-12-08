@@ -1,0 +1,25 @@
+# Secrets & environnement local (NE JAMAIS COMMITER)
+.env
+.env.*
+!.env.example
+
+# Notes internes locales (conservées sur disque, jamais poussées sur GitHub)
+GUIDE_*.md
+PLAN_*.md
+PITCH_*.md
+workflow_table.md
+
+# Environnements virtuels & caches Python
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+
+# Fichiers IDE & OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+*.log
+logs/
