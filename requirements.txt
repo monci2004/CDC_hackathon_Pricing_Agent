@@ -1,0 +1,7 @@
+# Dépendances Python — Bond Pricing Agent (Pricing Obligataire par Comparables)
+# Volontairement minimaliste pour un build Docker rapide et frugal.
+
+streamlit>=1.38,<2.0
+pandas>=2.1,<3.0
+python-dotenv>=1.0,<2.0
+psycopg2-binary>=2.9,<3.0
