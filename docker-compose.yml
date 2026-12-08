@@ -1,0 +1,25 @@
+# ============================================================================
+# docker-compose.yml — Lancement reproductible en local ou en environnement cible
+# ============================================================================
+# Utilisation rapide (mode mock par défaut, sans clé API requise) :
+#   docker compose up --build
+# Puis ouvrir : http://localhost:8501
+# ============================================================================
+
+services:
+  bond-pricing-app:
+    image: bond-pricing-agent:${APP_VERSION:-v1.0}
+    build:
+      context: .
+      dockerfile: Dockerfile
+    container_name: bond-pricing-agent-app
+    ports:
+      - "${APP_PORT:-8501}:8501"
+    env_file:
+      - path: .env
+        required: false
+    environment:
+      DATA_SOURCE_MODE: ${DATA_SOURCE_MODE:-mock}
+      AUDIT_MAIL_DRY_RUN: ${AUDIT_MAIL_DRY_RUN:-true}
+      MISTRAL_MODEL: ${MISTRAL_MODEL:-mistral-small-latest}
+    restart: unless-stopped
